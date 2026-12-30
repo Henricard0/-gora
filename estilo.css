@@ -88,4 +88,5 @@ main{padding-left:max(40px,env(safe-area-inset-left,0px));padding-right:max(40px
 #dito{width:100%;border:1px solid var(--campo);border-radius:10px;padding:12px 14px;line-height:1.6;font-size:16px;resize:none;background:#fff}
 .menu button.falar,.menu button.falar:hover{background:var(--verde);color:#fff;font-weight:600;justify-content:center;gap:10px}.menu button.falar:hover{background:var(--verde2)}
 @media(min-width:821px){.menu button.falar{margin-top:12px}}@media(max-width:820px){.menu button.falar{gap:2px}}
+.resumo{font-size:17px;line-height:1.6;max-width:70ch}
 
